@@ -1,0 +1,5 @@
+# Chỉ có trên máy này (không đẩy lên GitHub)
+.claude/
+node_modules/
+PLAN_*.md
+private/
